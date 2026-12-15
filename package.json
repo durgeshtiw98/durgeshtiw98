@@ -1,0 +1,27 @@
+{
+  "name": "durgeshtiw98",
+  "version": "1.0.0",
+  "description": "<!-- **durgeshtiw98/durgeshtiw98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/durgeshtiw98/durgeshtiw98.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/durgeshtiw98/durgeshtiw98/issues"
+  },
+  "homepage": "https://github.com/durgeshtiw98/durgeshtiw98#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

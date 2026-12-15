@@ -1,0 +1,101 @@
+{
+  "username": "durgeshtiw98",
+  "name": "DURGESH",
+  "role": "Software engineer at Mastercard building secure, reliable payment APIs",
+  "location": "New York, USA",
+  "photo": "../myImage.png",
+  "about": [
+    {
+      "message": "Building Mastercard payment APIs for vendors and partners",
+      "date": "Today"
+    },
+    {
+      "message": "Learning Rust",
+      "date": "This week"
+    },
+    {
+      "message": "Shipping projects",
+      "date": "Last month"
+    },
+    {
+      "message": "Started building",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "HTML5",
+    "CSS",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "Project one",
+      "url": "https://github.com/durgeshtiw98",
+      "description": "Add a project description in profile/config.json.",
+      "language": "JavaScript",
+      "tags": [
+        "web",
+        "open source"
+      ]
+    },
+    {
+      "name": "Project two",
+      "url": "https://github.com/durgeshtiw98",
+      "description": "Add a project description in profile/config.json.",
+      "language": "TypeScript",
+      "tags": [
+        "app",
+        "design"
+      ]
+    },
+    {
+      "name": "Project three",
+      "url": "https://github.com/durgeshtiw98",
+      "description": "Add a project description in profile/config.json.",
+      "language": "JavaScript",
+      "tags": [
+        "creative",
+        "web"
+      ]
+    },
+    {
+      "name": "Project four",
+      "url": "https://github.com/durgeshtiw98",
+      "description": "Add a project description in profile/config.json.",
+      "language": "HTML",
+      "tags": [
+        "web",
+        "experiment"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/durgeshtiw98"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/durgeshtiw98"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:durgeshtiwari.ai@gmail.com"
+    }
+  ],
+  "photoCrop": {
+    "left": 285,
+    "top": 120,
+    "width": 700,
+    "height": 700
+  }
+}
